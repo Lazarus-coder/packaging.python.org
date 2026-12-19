@@ -27,6 +27,12 @@ the guide locally to test your changes.
 
 .. _contributing guide: https://packaging.python.org/contribute
 
+After running ``nox -s build``, try
+``python scripts/find_spec.py pylock requires-python`` from the repository root.
+This offline lookup matches words in specification titles and headings. It
+prints JSON with the source paths and local HTML links for each match.
+Rebuild after changing the guide to refresh the search index.
+
 License
 -------
 
